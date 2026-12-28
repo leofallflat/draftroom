@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-en.png" alt="Draftroom: a story canvas for writers" width="100%">
+  <img src="https://leofallflat.github.io/draftroom/assets/banner-en.png" alt="Draftroom: a story canvas for writers" width="100%">
 </p>
 
 <p align="center">
@@ -12,12 +12,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/leofallflat/draftroom/releases/download/v1.0.0/Draftroom-1.0.0.dmg"><img src="assets/download-mac-en.png" alt="Download for Mac" width="320"></a>
+  <a href="https://github.com/leofallflat/draftroom/releases/download/v1.0.0/Draftroom-1.0.0.dmg"><img src="https://leofallflat.github.io/draftroom/assets/download-mac-en.png" alt="Download for Mac" width="320"></a>
 </p>
 
 <p align="center">
   <sub>Free · Apple silicon and Intel · Notarized by Apple</sub><br>
-  <sub><a href="#windows">Windows (preview)</a> · <a href="https://github.com/leofallflat/draftroom/releases">All releases</a></sub>
+  <sub><a href="https://github.com/leofallflat/draftroom/releases/download/v1.0.0/Draftroom-1.0.0.dmg">Download Draftroom-1.0.0.dmg</a> · <a href="#windows">Windows (preview)</a> · <a href="https://github.com/leofallflat/draftroom/releases">All releases</a></sub>
 </p>
 
 <br>
@@ -31,7 +31,7 @@ Work the story out on the canvas, write it card by card, and export the manuscri
 <br>
 
 <p align="center">
-  <img src="assets/en/01-canvas.png" alt="Map your story on a canvas" width="100%">
+  <img src="https://leofallflat.github.io/draftroom/assets/en/01-canvas.png" alt="Map your story on a canvas" width="100%">
 </p>
 
 **Canvas** · Each piece of the story is a card with a title and a synopsis, joined to the others by lines. Solid lines are the main plot, dashed lines are subplots.
@@ -41,21 +41,21 @@ Work the story out on the canvas, write it card by card, and export the manuscri
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/en/02-write.png" alt="Click a card and write"><br><br>
+      <img src="https://leofallflat.github.io/draftroom/assets/en/02-write.png" alt="Click a card and write"><br><br>
       <b>Text</b> · Click a card and write beside it, with the canvas still in view. Paper, font, size, and line spacing can be changed.
     </td>
     <td width="50%" valign="top">
-      <img src="assets/en/03-read-through.png" alt="Read Through, and pick a path"><br><br>
+      <img src="https://leofallflat.github.io/draftroom/assets/en/03-read-through.png" alt="Read Through, and pick a path"><br><br>
       <b>Read Through</b> · Read the text of the cards along a line as one continuous piece, choosing a path at each fork.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/en/04-outline.png" alt="An outline that builds itself"><br><br>
+      <img src="https://leofallflat.github.io/draftroom/assets/en/04-outline.png" alt="An outline that builds itself"><br><br>
       <b>Outline</b> · The cards you connect are arranged into an outline automatically.
     </td>
     <td width="50%" valign="top">
-      <img src="assets/en/05-export.png" alt="Export the whole story"><br><br>
+      <img src="https://leofallflat.github.io/draftroom/assets/en/05-export.png" alt="Export the whole story"><br><br>
       <b>Export</b> · Word, Markdown, plain text, or web page, with the text, the outline, or both.
     </td>
   </tr>
@@ -64,7 +64,7 @@ Work the story out on the canvas, write it card by card, and export the manuscri
 <br>
 
 <p align="center">
-  <img src="assets/en/06-appearance.png" alt="Light, sepia, and dark" width="100%">
+  <img src="https://leofallflat.github.io/draftroom/assets/en/06-appearance.png" alt="Light, sepia, and dark" width="100%">
 </p>
 
 **Appearance** · Light, sepia, and dark. The interface comes in English and Simplified Chinese.

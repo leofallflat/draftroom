@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-zh.png" alt="一沓 Draftroom：给创作者的故事画布" width="100%">
+  <img src="https://leofallflat.github.io/draftroom/assets/banner-zh.png" alt="一沓 Draftroom：给创作者的故事画布" width="100%">
 </p>
 
 <p align="center">
@@ -12,12 +12,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/leofallflat/draftroom/releases/download/v1.0.0/Draftroom-1.0.0.dmg"><img src="assets/download-mac-zh.png" alt="下载 Mac 版" width="285"></a>
+  <a href="https://github.com/leofallflat/draftroom/releases/download/v1.0.0/Draftroom-1.0.0.dmg"><img src="https://leofallflat.github.io/draftroom/assets/download-mac-zh.png" alt="下载 Mac 版" width="285"></a>
 </p>
 
 <p align="center">
   <sub>免费 · 苹果芯片和 Intel 的 Mac 通用 · 已通过苹果公证</sub><br>
-  <sub><a href="#windows">Windows 版（预览）</a> · <a href="https://github.com/leofallflat/draftroom/releases">全部版本</a></sub>
+  <sub><a href="https://github.com/leofallflat/draftroom/releases/download/v1.0.0/Draftroom-1.0.0.dmg">直接下载 Draftroom-1.0.0.dmg</a> · <a href="#windows">Windows 版（预览）</a> · <a href="https://github.com/leofallflat/draftroom/releases">全部版本</a></sub>
 </p>
 
 <br>
@@ -31,7 +31,7 @@
 <br>
 
 <p align="center">
-  <img src="assets/zh/01-canvas.png" alt="用一张画布，理清故事脉络" width="100%">
+  <img src="https://leofallflat.github.io/draftroom/assets/zh/01-canvas.png" alt="用一张画布，理清故事脉络" width="100%">
 </p>
 
 **画布** · 故事的每一段是一个方块，写上标题和摘要，用线连起来。主线是实线，支线是虚线。
@@ -41,21 +41,21 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/zh/02-write.png" alt="点开方块，编辑正文"><br><br>
+      <img src="https://leofallflat.github.io/draftroom/assets/zh/02-write.png" alt="点开方块，编辑正文"><br><br>
       <b>正文</b> · 点开方块就在旁边写，画布不用收起来。纸张、字体、字号和行距都能调。
     </td>
     <td width="50%" valign="top">
-      <img src="assets/zh/03-read-through.png" alt="顺读，选择故事分支"><br><br>
+      <img src="https://leofallflat.github.io/draftroom/assets/zh/03-read-through.png" alt="顺读，选择故事分支"><br><br>
       <b>顺读</b> · 沿着线把各个方块的正文连成一整篇来读，遇到分岔时选走哪一条。
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/zh/04-outline.png" alt="自动排成大纲"><br><br>
+      <img src="https://leofallflat.github.io/draftroom/assets/zh/04-outline.png" alt="自动排成大纲"><br><br>
       <b>大纲</b> · 连好的方块会自动排成一份大纲。
     </td>
     <td width="50%" valign="top">
-      <img src="assets/zh/05-export.png" alt="导出全部作品"><br><br>
+      <img src="https://leofallflat.github.io/draftroom/assets/zh/05-export.png" alt="导出全部作品"><br><br>
       <b>导出</b> · Word、Markdown、纯文本和网页，正文和提纲都能导出。
     </td>
   </tr>
@@ -64,7 +64,7 @@
 <br>
 
 <p align="center">
-  <img src="assets/zh/06-appearance.png" alt="深色、护眼、浅色" width="100%">
+  <img src="https://leofallflat.github.io/draftroom/assets/zh/06-appearance.png" alt="深色、护眼、浅色" width="100%">
 </p>
 
 **外观** · 浅色、护眼、深色三种。界面有简体中文和英文。
@@ -84,7 +84,7 @@
 <summary><b>展开功能一览图</b></summary>
 <br>
 <p align="center">
-  <img src="assets/guide-zh.png" alt="一沓 Draftroom 功能一览" width="100%">
+  <img src="https://leofallflat.github.io/draftroom/assets/guide-zh.png" alt="一沓 Draftroom 功能一览" width="100%">
 </p>
 </details>
 
