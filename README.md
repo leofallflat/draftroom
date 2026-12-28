@@ -12,12 +12,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/leoyutinggao-blip/draftroom/releases/download/v1.0.0/Draftroom-1.0.0.dmg"><img src="assets/download-mac-zh.png" alt="下载 Mac 版" width="285"></a>
+  <a href="https://github.com/leofallflat/draftroom/releases/download/v1.0.0/Draftroom-1.0.0.dmg"><img src="assets/download-mac-zh.png" alt="下载 Mac 版" width="285"></a>
 </p>
 
 <p align="center">
   <sub>免费 · 苹果芯片和 Intel 的 Mac 通用 · 已通过苹果公证</sub><br>
-  <sub><a href="#windows">Windows 版（预览）</a> · <a href="https://github.com/leoyutinggao-blip/draftroom/releases">全部版本</a></sub>
+  <sub><a href="#windows">Windows 版（预览）</a> · <a href="https://github.com/leofallflat/draftroom/releases">全部版本</a></sub>
 </p>
 
 <br>
@@ -92,7 +92,7 @@
 
 ### Mac
 
-1. 下载 [Draftroom-1.0.0.dmg](https://github.com/leoyutinggao-blip/draftroom/releases/download/v1.0.0/Draftroom-1.0.0.dmg)。
+1. 下载 [Draftroom-1.0.0.dmg](https://github.com/leofallflat/draftroom/releases/download/v1.0.0/Draftroom-1.0.0.dmg)。
 2. 双击打开，把里面的图标拖进「应用程序」文件夹。
 
 需要 macOS 13 或更新的系统，苹果芯片和 Intel 的 Mac 都能用。安装包已通过苹果公证，打开时不会被系统拦下。
@@ -103,9 +103,9 @@ Mac App Store 版正在审核，上架后这里会放上链接。
 
 ### Windows（预览）
 
-> Windows 版已经打好包，但还没有在 Windows 电脑上实测过。打不开或者用着不对劲，请在 [Issues](https://github.com/leoyutinggao-blip/draftroom/issues) 里说一声。
+> Windows 版已经打好包，但还没有在 Windows 电脑上实测过。打不开或者用着不对劲，请在 [Issues](https://github.com/leofallflat/draftroom/issues) 里说一声。
 
-1. 下载 [Draftroom-1.0.0-win-x64.zip](https://github.com/leoyutinggao-blip/draftroom/releases/download/v1.0.0/Draftroom-1.0.0-win-x64.zip)。
+1. 下载 [Draftroom-1.0.0-win-x64.zip](https://github.com/leofallflat/draftroom/releases/download/v1.0.0/Draftroom-1.0.0-win-x64.zip)。
 2. 把压缩包完整解压到一个文件夹，双击里面的「一沓.exe」，不用安装。
 3. 第一次打开如果弹出「Windows 已保护你的电脑」，点「更多信息」，再点「仍要运行」。
 
@@ -113,9 +113,9 @@ Mac App Store 版正在审核，上架后这里会放上链接。
 
 ## 隐私和支持
 
-一沓不联网，不收集任何数据，稿子只在你选的文件夹里。完整说明见[隐私政策和技术支持](https://leoyutinggao-blip.github.io/draftroom/)。
+一沓不联网，不收集任何数据，稿子只在你选的文件夹里。完整说明见[隐私政策和技术支持](https://leofallflat.github.io/draftroom/)。
 
-问题和建议可以提在 [Issues](https://github.com/leoyutinggao-blip/draftroom/issues)。
+问题和建议可以提在 [Issues](https://github.com/leofallflat/draftroom/issues)。
 
 <br>
 

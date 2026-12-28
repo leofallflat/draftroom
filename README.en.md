@@ -12,12 +12,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/leoyutinggao-blip/draftroom/releases/download/v1.0.0/Draftroom-1.0.0.dmg"><img src="assets/download-mac-en.png" alt="Download for Mac" width="320"></a>
+  <a href="https://github.com/leofallflat/draftroom/releases/download/v1.0.0/Draftroom-1.0.0.dmg"><img src="assets/download-mac-en.png" alt="Download for Mac" width="320"></a>
 </p>
 
 <p align="center">
   <sub>Free · Apple silicon and Intel · Notarized by Apple</sub><br>
-  <sub><a href="#windows">Windows (preview)</a> · <a href="https://github.com/leoyutinggao-blip/draftroom/releases">All releases</a></sub>
+  <sub><a href="#windows">Windows (preview)</a> · <a href="https://github.com/leofallflat/draftroom/releases">All releases</a></sub>
 </p>
 
 <br>
@@ -80,7 +80,7 @@ And the two things writers care about most:
 
 ### Mac
 
-1. Download [Draftroom-1.0.0.dmg](https://github.com/leoyutinggao-blip/draftroom/releases/download/v1.0.0/Draftroom-1.0.0.dmg).
+1. Download [Draftroom-1.0.0.dmg](https://github.com/leofallflat/draftroom/releases/download/v1.0.0/Draftroom-1.0.0.dmg).
 2. Open it and drag the icon into the Applications folder.
 
 Requires macOS 13 or later, on Apple silicon or Intel. The installer is notarized by Apple, so it opens without a security warning.
@@ -91,9 +91,9 @@ The Mac App Store version is in review. The link will be added here once it is a
 
 ### Windows (preview)
 
-> The Windows build is packaged but has not been tested on a Windows computer yet. If it does not open or something looks wrong, please say so in [Issues](https://github.com/leoyutinggao-blip/draftroom/issues).
+> The Windows build is packaged but has not been tested on a Windows computer yet. If it does not open or something looks wrong, please say so in [Issues](https://github.com/leofallflat/draftroom/issues).
 
-1. Download [Draftroom-1.0.0-win-x64.zip](https://github.com/leoyutinggao-blip/draftroom/releases/download/v1.0.0/Draftroom-1.0.0-win-x64.zip).
+1. Download [Draftroom-1.0.0-win-x64.zip](https://github.com/leofallflat/draftroom/releases/download/v1.0.0/Draftroom-1.0.0-win-x64.zip).
 2. Extract the whole archive into a folder and double-click `一沓.exe`. There is nothing to install.
 3. If Windows shows "Windows protected your PC" the first time, click "More info," then "Run anyway."
 
@@ -101,9 +101,9 @@ Requires 64-bit Windows 10 or 11.
 
 ## Privacy and support
 
-Draftroom does not use the network and collects no data. Your writing stays in the folder you choose. The full statement is on the [privacy policy and support page](https://leoyutinggao-blip.github.io/draftroom/).
+Draftroom does not use the network and collects no data. Your writing stays in the folder you choose. The full statement is on the [privacy policy and support page](https://leofallflat.github.io/draftroom/).
 
-Questions and suggestions are welcome in [Issues](https://github.com/leoyutinggao-blip/draftroom/issues).
+Questions and suggestions are welcome in [Issues](https://github.com/leofallflat/draftroom/issues).
 
 <br>
 
