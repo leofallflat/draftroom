@@ -78,13 +78,31 @@
 
 ## 每个按钮是干什么的
 
-一张图看完整个界面：顶栏、画布、编辑窗格、排版工具栏、状态栏，每个按钮都标了号。
+《功能一览》把整个界面分成顶栏、画布、编辑窗格、排版工具栏、状态栏五块，每个按钮都标了号，逐个说明。Mac 安装包里也带着这份 PDF。
+
+- [PDF 版（6 页）](https://leofallflat.github.io/draftroom/assets/guide-zh.pdf)：放大了看、打印都清楚
+- [高清长图](https://leofallflat.github.io/draftroom/assets/guide-zh.png)：一张图，方便转发
 
 <details>
-<summary><b>展开功能一览图</b></summary>
+<summary><b>直接在这里看（点图片可以放大）</b></summary>
 <br>
 <p align="center">
-  <img src="https://leofallflat.github.io/draftroom/assets/guide-zh.png" alt="一沓 Draftroom 功能一览" width="100%">
+  <img src="https://leofallflat.github.io/draftroom/assets/guide-zh/0-overview.png" alt="界面总览：窗口分成五块" width="100%">
+</p>
+<p align="center">
+  <img src="https://leofallflat.github.io/draftroom/assets/guide-zh/1-topbar.png" alt="顶栏的按钮" width="100%">
+</p>
+<p align="center">
+  <img src="https://leofallflat.github.io/draftroom/assets/guide-zh/2-canvas.png" alt="画布上的方块、连线和工具" width="100%">
+</p>
+<p align="center">
+  <img src="https://leofallflat.github.io/draftroom/assets/guide-zh/3-pane.png" alt="编辑窗格" width="100%">
+</p>
+<p align="center">
+  <img src="https://leofallflat.github.io/draftroom/assets/guide-zh/4-toolbar.png" alt="排版工具栏" width="100%">
+</p>
+<p align="center">
+  <img src="https://leofallflat.github.io/draftroom/assets/guide-zh/5-statusbar.png" alt="状态栏" width="100%">
 </p>
 </details>
 
@@ -93,7 +111,7 @@
 ### Mac
 
 1. 下载 [Draftroom-1.0.0.dmg](https://github.com/leofallflat/draftroom/releases/download/v1.0.0/Draftroom-1.0.0.dmg)。
-2. 双击打开，把里面的图标拖进「应用程序」文件夹。
+2. 双击打开，把里面的图标拖进「应用程序」文件夹。旁边的「功能一览.pdf」是使用说明，讲每个按钮是干什么的。
 
 需要 macOS 13 或更新的系统，苹果芯片和 Intel 的 Mac 都能用。安装包已通过苹果公证，打开时不会被系统拦下。
 

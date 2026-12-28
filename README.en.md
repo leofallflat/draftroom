@@ -81,7 +81,7 @@ And the two things writers care about most:
 ### Mac
 
 1. Download [Draftroom-1.0.0.dmg](https://github.com/leofallflat/draftroom/releases/download/v1.0.0/Draftroom-1.0.0.dmg).
-2. Open it and drag the icon into the Applications folder.
+2. Open it and drag the icon into the Applications folder. The PDF beside it is a guide to every button. It is in Chinese for now, and you can also [read it online](https://leofallflat.github.io/draftroom/assets/guide-zh.pdf).
 
 Requires macOS 13 or later, on Apple silicon or Intel. The installer is notarized by Apple, so it opens without a security warning.
 
