@@ -1,0 +1,124 @@
+<p align="center">
+  <img src="assets/banner-zh.png" alt="一沓 Draftroom：给创作者的故事画布" width="100%">
+</p>
+
+<p align="center">
+  <b>简体中文</b> · <a href="README.en.md">English</a>
+</p>
+
+<p align="center">
+  写小说，写剧本，写游戏剧情，「一沓」为你提供梳理思路的画布和成文的正文编辑器。<br>
+  这是给文字创作者的故事画布。
+</p>
+
+<p align="center">
+  <a href="https://github.com/leoyutinggao-blip/draftroom/releases/download/v1.0.0/Draftroom-1.0.0.dmg"><img src="assets/download-mac-zh.png" alt="下载 Mac 版" width="285"></a>
+</p>
+
+<p align="center">
+  <sub>免费 · 苹果芯片和 Intel 的 Mac 通用 · 已通过苹果公证</sub><br>
+  <sub><a href="#windows">Windows 版（预览）</a> · <a href="https://github.com/leoyutinggao-blip/draftroom/releases">全部版本</a></sub>
+</p>
+
+<br>
+
+## 一沓是什么
+
+「一沓」是为写小说、剧本和游戏剧情或者一切文字工作设计的写作软件。它在同一个窗口里放了两样东西：一张用来梳理思路的画布，和一个用来成文的正文编辑器。
+
+先在画布上把故事理清楚，再一块一块写成正文，最后导出成稿。
+
+<br>
+
+<p align="center">
+  <img src="assets/zh/01-canvas.png" alt="用一张画布，理清故事脉络" width="100%">
+</p>
+
+**画布** · 故事的每一段是一个方块，写上标题和摘要，用线连起来。主线是实线，支线是虚线。
+
+<br>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/zh/02-write.png" alt="点开方块，编辑正文"><br><br>
+      <b>正文</b> · 点开方块就在旁边写，画布不用收起来。纸张、字体、字号和行距都能调。
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/zh/03-read-through.png" alt="顺读，选择故事分支"><br><br>
+      <b>顺读</b> · 沿着线把各个方块的正文连成一整篇来读，遇到分岔时选走哪一条。
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/zh/04-outline.png" alt="自动排成大纲"><br><br>
+      <b>大纲</b> · 连好的方块会自动排成一份大纲。
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/zh/05-export.png" alt="导出全部作品"><br><br>
+      <b>导出</b> · Word、Markdown、纯文本和网页，正文和提纲都能导出。
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<p align="center">
+  <img src="assets/zh/06-appearance.png" alt="深色、护眼、浅色" width="100%">
+</p>
+
+**外观** · 浅色、护眼、深色三种。界面有简体中文和英文。
+
+<br>
+
+还有两件写东西的人最在意的事：
+
+- **自动保存**：边写边存。闪退或断电之后再打开，没存上的内容会自动恢复。
+- **稿子只存在你自己的电脑上**：不用注册，不联网，不收集任何数据。
+
+## 每个按钮是干什么的
+
+一张图看完整个界面：顶栏、画布、编辑窗格、排版工具栏、状态栏，每个按钮都标了号。
+
+<details>
+<summary><b>展开功能一览图</b></summary>
+<br>
+<p align="center">
+  <img src="assets/guide-zh.png" alt="一沓 Draftroom 功能一览" width="100%">
+</p>
+</details>
+
+## 下载和安装
+
+### Mac
+
+1. 下载 [Draftroom-1.0.0.dmg](https://github.com/leoyutinggao-blip/draftroom/releases/download/v1.0.0/Draftroom-1.0.0.dmg)。
+2. 双击打开，把里面的图标拖进「应用程序」文件夹。
+
+需要 macOS 13 或更新的系统，苹果芯片和 Intel 的 Mac 都能用。安装包已通过苹果公证，打开时不会被系统拦下。
+
+Mac App Store 版正在审核，上架后这里会放上链接。
+
+<a id="windows"></a>
+
+### Windows（预览）
+
+> Windows 版已经打好包，但还没有在 Windows 电脑上实测过。打不开或者用着不对劲，请在 [Issues](https://github.com/leoyutinggao-blip/draftroom/issues) 里说一声。
+
+1. 下载 [Draftroom-1.0.0-win-x64.zip](https://github.com/leoyutinggao-blip/draftroom/releases/download/v1.0.0/Draftroom-1.0.0-win-x64.zip)。
+2. 把压缩包完整解压到一个文件夹，双击里面的「一沓.exe」，不用安装。
+3. 第一次打开如果弹出「Windows 已保护你的电脑」，点「更多信息」，再点「仍要运行」。
+
+需要 64 位的 Windows 10 或 11。
+
+## 隐私和支持
+
+一沓不联网，不收集任何数据，稿子只在你选的文件夹里。完整说明见[隐私政策和技术支持](https://leoyutinggao-blip.github.io/draftroom/)。
+
+问题和建议可以提在 [Issues](https://github.com/leoyutinggao-blip/draftroom/issues)。
+
+<br>
+
+<p align="center">
+  <sub>© 2026 LeoFallFlat</sub>
+</p>
