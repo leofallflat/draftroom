@@ -74,17 +74,17 @@ Work the story out on the canvas, write it card by card, and export the manuscri
 And the two things writers care about most:
 
 - **Autosave**: your work is saved as you type. After a crash or a power cut, unsaved writing is restored when you reopen the project.
-- **Your work stays on your computer**: no account, no uploads, no data collected. The only thing the app uses the network for is checking for a new version: read-only, and you can turn it off.
+- **Your work stays on your computer**: no account, no data collected. Draftroom goes online only to check for updates. It only checks the version number and never uploads your writing or personal information.
 
 ## What's new
 
-**1.0.1** (2026-12-29) · The editor can stay closed: once you close it, clicking a card only selects it, and the whole window is left to the canvas. To write, double-click the bottom line of a card. Also, from this version on the app tells you when a new version is out, so updating to 1.0.1 is strongly recommended. See the [changelog](CHANGELOG.en.md) for everything.
+**1.0.1** (2026-12-29) · Once you close the editor, clicking a card just selects it. Double-click a title or synopsis to edit it on the card, or double-click the bottom line to open the editor. I strongly recommend updating to 1.0.1. It's the first version that lets you know when an update is available. See the [changelog](CHANGELOG.en.md) for details.
 
 <details>
 <summary><b>See it in pictures</b></summary>
 <br>
 <p align="center">
-  <img src="https://leofallflat.github.io/draftroom/assets/news/1.0.1-pane-en.png" alt="1.0.1: the editor can stay closed" width="100%">
+  <img src="https://leofallflat.github.io/draftroom/assets/news/1.0.1-pane-en.png?v=2" alt="1.0.1: the editor can stay closed" width="100%">
 </p>
 </details>
 
@@ -113,7 +113,7 @@ Requires 64-bit Windows 10 or 11.
 
 ## Privacy and support
 
-Draftroom collects no data, and your writing stays in the folder you choose. Starting with 1.0.1, the version you download directly asks GitHub for the latest version number at most once a day. It asks for the version number only and uploads nothing about you, and you can turn it off in the menu (the Draftroom menu on a Mac, the Help menu on Windows), after which the app does not use the network at all. The full statement is on the [privacy policy and support page](https://leofallflat.github.io/draftroom/).
+Draftroom collects no data, and your writing stays in the folder you choose. Starting with 1.0.1, the versions you download here check GitHub for updates at startup, at most once a day. Draftroom only checks the version number. It never uploads your writing or personal information. To work entirely offline, uncheck "Check for Updates Automatically" in the Draftroom menu on Mac or the Help menu on Windows. The full statement is on the [privacy policy and support page](https://leofallflat.github.io/draftroom/).
 
 Questions and suggestions are welcome in [Issues](https://github.com/leofallflat/draftroom/issues).
 
