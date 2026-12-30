@@ -133,7 +133,7 @@ Mac App Store 版正在审核，上架后这里会放上链接。
 
 ### Windows（预览）
 
-> Windows 版已经打好包，但还没有在 Windows 电脑上实测过。打不开或者用着不对劲，请在 [Issues](https://github.com/leofallflat/draftroom/issues) 里说一声。
+> 打不开或者用着不对劲，请在 [Issues](https://github.com/leofallflat/draftroom/issues) 里说一声。
 
 1. 下载 [Draftroom-1.0.1-win-x64.zip](https://github.com/leofallflat/draftroom/releases/download/v1.0.1/Draftroom-1.0.1-win-x64.zip)。
 2. 把压缩包完整解压到一个文件夹，双击里面的「一沓.exe」，不用安装。
