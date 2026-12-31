@@ -12,12 +12,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/leofallflat/draftroom/releases/download/v1.0.1/Draftroom-1.0.1.dmg"><img src="https://leofallflat.github.io/draftroom/assets/download-mac-en.png?v=1.0.1" alt="Download for Mac" width="320"></a>
+  <a href="https://github.com/leofallflat/draftroom/releases/download/v1.1.0/Draftroom-1.1.0.dmg"><img src="https://leofallflat.github.io/draftroom/assets/download-mac-en.png?v=1.1.0" alt="Download for Mac" width="320"></a>
 </p>
 
 <p align="center">
   <sub>Free · Apple silicon and Intel · Notarized by Apple</sub><br>
-  <sub><a href="https://github.com/leofallflat/draftroom/releases/download/v1.0.1/Draftroom-1.0.1.dmg">Download Draftroom-1.0.1.dmg</a> · <a href="#windows">Windows (preview)</a> · <a href="https://github.com/leofallflat/draftroom/releases">All releases</a></sub>
+  <sub><a href="https://github.com/leofallflat/draftroom/releases/download/v1.1.0/Draftroom-1.1.0.dmg">Download Draftroom-1.1.0.dmg</a> · <a href="#windows">Windows</a> · <a href="https://github.com/leofallflat/draftroom/releases">All releases</a></sub>
 </p>
 
 <br>
@@ -74,25 +74,17 @@ Work the story out on the canvas, write it card by card, and export the manuscri
 And the two things writers care about most:
 
 - **Autosave**: your work is saved as you type. After a crash or a power cut, unsaved writing is restored when you reopen the project.
-- **Your work stays on your computer**: no account, no data collected. Draftroom goes online only to check for updates. It only checks the version number and never uploads your writing or personal information.
+- **Your work stays on your computer**: no account, no data collected. Draftroom goes online only to check for updates and download them. It never uploads your writing or personal information.
 
 ## What's new
 
-**1.0.1** (2026-12-29) · Once you close the editor, clicking a card just selects it. Double-click a title or synopsis to edit it on the card, or double-click the bottom line to open the editor. I strongly recommend updating to 1.0.1. It's the first version that lets you know when an update is available. See the [changelog](CHANGELOG.en.md) for details.
-
-<details>
-<summary><b>See it in pictures</b></summary>
-<br>
-<p align="center">
-  <img src="https://leofallflat.github.io/draftroom/assets/news/1.0.1-pane-en.png?v=2" alt="1.0.1: the editor can stay closed" width="100%">
-</p>
-</details>
+**1.1.0** (2026-12-31) · Draftroom now downloads new versions in the background, and you have the new one the next time you open it. The Windows version is an installer, so there's nothing to extract. Lines can have their own colors. If a project folder is moved or a file is damaged, you can still get your work back. 1.0.1 and 1.0.0 can't update themselves yet, so please download and install 1.1.0 once. See the [changelog](CHANGELOG.en.md) for details.
 
 ## Download and install
 
 ### Mac
 
-1. Download [Draftroom-1.0.1.dmg](https://github.com/leofallflat/draftroom/releases/download/v1.0.1/Draftroom-1.0.1.dmg).
+1. Download [Draftroom-1.1.0.dmg](https://github.com/leofallflat/draftroom/releases/download/v1.1.0/Draftroom-1.1.0.dmg).
 2. Open it and drag the icon into the Applications folder. The PDF beside it is a guide to every button. It is in Chinese for now, and you can also [read it online](https://leofallflat.github.io/draftroom/assets/guide-zh.pdf).
 
 Requires macOS 13 or later, on Apple silicon or Intel. The installer is notarized by Apple, so it opens without a security warning.
@@ -101,19 +93,23 @@ The Mac App Store version is in review. The link will be added here once it is a
 
 <a id="windows"></a>
 
-### Windows (preview)
+### Windows
 
 > If it does not open or something looks wrong, please say so in [Issues](https://github.com/leofallflat/draftroom/issues).
 
-1. Download [Draftroom-1.0.1-win-x64.zip](https://github.com/leofallflat/draftroom/releases/download/v1.0.1/Draftroom-1.0.1-win-x64.zip).
-2. Extract the whole archive into a folder and double-click `一沓.exe`. There is nothing to install.
-3. If Windows shows "Windows protected your PC" the first time, click "More info," then "Run anyway."
+1. Download [Draftroom-1.1.0-win-x64.exe](https://github.com/leofallflat/draftroom/releases/download/v1.1.0/Draftroom-1.1.0-win-x64.exe).
+2. Double-click it to install. Draftroom opens when it's done, and you'll find 一沓 Draftroom on the desktop and in the Start menu.
+3. If Windows shows "Windows protected your PC," click "More info," then "Run anyway."
 
 Requires 64-bit Windows 10 or 11.
 
+If you've been using 1.0.1 or 1.0.0, close it before you install. Your settings carry over automatically. You can delete the old folder once you've checked that none of your projects are inside it.
+
+If Draftroom ever fails to open after an update, download and install it again. Your projects and settings will still be there.
+
 ## Privacy and support
 
-Draftroom collects no data, and your writing stays in the folder you choose. Starting with 1.0.1, the versions you download here check GitHub for updates at startup, at most once a day. Draftroom only checks the version number. It never uploads your writing or personal information. To work entirely offline, uncheck "Check for Updates Automatically" in the Draftroom menu on Mac or the Help menu on Windows. The full statement is on the [privacy policy and support page](https://leofallflat.github.io/draftroom/).
+Draftroom collects no data, and your writing stays in the folder you choose. The versions you download here check GitHub for updates at startup, at most once a day, and download a new version in the background. Draftroom never uploads your writing or personal information. To work entirely offline, uncheck "Update Automatically" in the Draftroom menu on Mac or the Help menu on Windows. The full statement is on the [privacy policy and support page](https://leofallflat.github.io/draftroom/).
 
 Questions and suggestions are welcome in [Issues](https://github.com/leofallflat/draftroom/issues).
 

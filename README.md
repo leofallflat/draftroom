@@ -12,12 +12,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/leofallflat/draftroom/releases/download/v1.0.1/Draftroom-1.0.1.dmg"><img src="https://leofallflat.github.io/draftroom/assets/download-mac-zh.png?v=1.0.1" alt="下载 Mac 版" width="285"></a>
+  <a href="https://github.com/leofallflat/draftroom/releases/download/v1.1.0/Draftroom-1.1.0.dmg"><img src="https://leofallflat.github.io/draftroom/assets/download-mac-zh.png?v=1.1.0" alt="下载 Mac 版" width="285"></a>
 </p>
 
 <p align="center">
   <sub>免费 · 苹果芯片和 Intel 的 Mac 通用 · 已通过苹果公证</sub><br>
-  <sub><a href="https://github.com/leofallflat/draftroom/releases/download/v1.0.1/Draftroom-1.0.1.dmg">直接下载 Draftroom-1.0.1.dmg</a> · <a href="#windows">Windows 版（预览）</a> · <a href="https://github.com/leofallflat/draftroom/releases">全部版本</a> · <a href="CHANGELOG.md">更新日志</a></sub>
+  <sub><a href="https://github.com/leofallflat/draftroom/releases/download/v1.1.0/Draftroom-1.1.0.dmg">直接下载 Draftroom-1.1.0.dmg</a> · <a href="#windows">Windows 版</a> · <a href="https://github.com/leofallflat/draftroom/releases">全部版本</a> · <a href="CHANGELOG.md">更新日志</a></sub>
 </p>
 
 <br>
@@ -74,7 +74,7 @@
 还有两件写东西的人最在意的事：
 
 - **自动保存**：边写边存。闪退或断电之后再打开，没存上的内容会自动恢复。
-- **稿子只存在你自己的电脑上**：不用注册，不收集任何数据。软件只在检查更新时联网，只读取版本号，不上传你的任何信息。
+- **稿子只存在你自己的电脑上**：不用注册，不收集任何数据。软件只在检查和下载更新时联网，不上传你的任何信息。
 
 ## 每个按钮是干什么的
 
@@ -87,42 +87,34 @@
 <summary><b>直接在这里看（点图片可以放大）</b></summary>
 <br>
 <p align="center">
-  <img src="https://leofallflat.github.io/draftroom/assets/guide-zh/0-overview.png?v=1.0.1" alt="界面总览：窗口分成五块" width="100%">
+  <img src="https://leofallflat.github.io/draftroom/assets/guide-zh/0-overview.png?v=1.1.0" alt="界面总览：窗口分成五块" width="100%">
 </p>
 <p align="center">
-  <img src="https://leofallflat.github.io/draftroom/assets/guide-zh/1-topbar.png?v=1.0.1" alt="顶栏的按钮" width="100%">
+  <img src="https://leofallflat.github.io/draftroom/assets/guide-zh/1-topbar.png?v=1.1.0" alt="顶栏的按钮" width="100%">
 </p>
 <p align="center">
-  <img src="https://leofallflat.github.io/draftroom/assets/guide-zh/2-canvas.png?v=1.0.1" alt="画布上的方块、连线和工具" width="100%">
+  <img src="https://leofallflat.github.io/draftroom/assets/guide-zh/2-canvas.png?v=1.1.0" alt="画布上的方块、连线和工具" width="100%">
 </p>
 <p align="center">
-  <img src="https://leofallflat.github.io/draftroom/assets/guide-zh/3-pane.png?v=1.0.1" alt="编辑窗格" width="100%">
+  <img src="https://leofallflat.github.io/draftroom/assets/guide-zh/3-pane.png?v=1.1.0" alt="编辑窗格" width="100%">
 </p>
 <p align="center">
-  <img src="https://leofallflat.github.io/draftroom/assets/guide-zh/4-toolbar.png?v=1.0.1" alt="排版工具栏" width="100%">
+  <img src="https://leofallflat.github.io/draftroom/assets/guide-zh/4-toolbar.png?v=1.1.0" alt="排版工具栏" width="100%">
 </p>
 <p align="center">
-  <img src="https://leofallflat.github.io/draftroom/assets/guide-zh/5-statusbar.png?v=1.0.1" alt="状态栏" width="100%">
+  <img src="https://leofallflat.github.io/draftroom/assets/guide-zh/5-statusbar.png?v=1.1.0" alt="状态栏" width="100%">
 </p>
 </details>
 
 ## 最近更新
 
-**1.0.1**（2026-12-29）· 收起编辑窗格后，单击方块只会选中它。双击标题或摘要可以直接在方块上修改，双击底部的「正文」可以打开窗格写正文。强烈建议大家下载 1.0.1 版，从这一版起，有新版本时一沓会提醒你。详见[更新日志](CHANGELOG.md)。
-
-<details>
-<summary><b>看图说明</b></summary>
-<br>
-<p align="center">
-  <img src="https://leofallflat.github.io/draftroom/assets/news/1.0.1-pane-zh.png?v=2" alt="1.0.1：编辑窗格可以保持收起" width="100%">
-</p>
-</details>
+**1.1.0**（2026-12-31）· 有新版本时，一沓会在后台下载，下次打开就是新版本。Windows 版改成了安装程序，不用再解压。连线可以设颜色。项目文件夹被移走，或者文件损坏时，写过的内容也能找回来。1.0.1 和 1.0.0 还不能自动更新，请下载 1.1.0 安装一次。详见[更新日志](CHANGELOG.md)。
 
 ## 下载和安装
 
 ### Mac
 
-1. 下载 [Draftroom-1.0.1.dmg](https://github.com/leofallflat/draftroom/releases/download/v1.0.1/Draftroom-1.0.1.dmg)。
+1. 下载 [Draftroom-1.1.0.dmg](https://github.com/leofallflat/draftroom/releases/download/v1.1.0/Draftroom-1.1.0.dmg)。
 2. 双击打开，把里面的图标拖进「应用程序」文件夹。旁边的「功能一览.pdf」是使用说明，讲每个按钮是干什么的。
 
 需要 macOS 13 或更新的系统，苹果芯片和 Intel 的 Mac 都能用。安装包已通过苹果公证，打开时不会被系统拦下。
@@ -131,19 +123,23 @@ Mac App Store 版正在审核，上架后这里会放上链接。
 
 <a id="windows"></a>
 
-### Windows（预览）
+### Windows
 
 > 打不开或者用着不对劲，请在 [Issues](https://github.com/leofallflat/draftroom/issues) 里说一声。
 
-1. 下载 [Draftroom-1.0.1-win-x64.zip](https://github.com/leofallflat/draftroom/releases/download/v1.0.1/Draftroom-1.0.1-win-x64.zip)。
-2. 把压缩包完整解压到一个文件夹，双击里面的「一沓.exe」，不用安装。
-3. 第一次打开如果弹出「Windows 已保护你的电脑」，点「更多信息」，再点「仍要运行」。
+1. 下载 [Draftroom-1.1.0-win-x64.exe](https://github.com/leofallflat/draftroom/releases/download/v1.1.0/Draftroom-1.1.0-win-x64.exe)。
+2. 双击安装，装好以后会自动打开。桌面和开始菜单里都有「一沓 Draftroom」。
+3. 如果弹出「Windows 已保护你的电脑」，点「更多信息」，再点「仍要运行」。
 
 需要 64 位的 Windows 10 或 11。
 
+用过 1.0.1 或 1.0.0 的，先关掉旧版再安装，之前的设置会自动沿用。旧版的文件夹可以删掉，删之前请确认稿子没有放在里面。
+
+以后如果更新完打不开，重新下载安装一次就好，稿子和设置都还在。
+
 ## 隐私和支持
 
-一沓不收集任何数据，稿子只在你选的文件夹里。从 1.0.1 起，直接下载的版本会在启动时到 GitHub 检查更新，每天最多一次。检查更新只读取版本号，不会把你的任何信息上传到任何地方。如果完全不想联网，在「一沓」（Mac）或「帮助」（Windows）菜单里取消勾选「自动检查更新」就可以了。完整说明见[隐私政策和技术支持](https://leofallflat.github.io/draftroom/)。
+一沓不收集任何数据，稿子只在你选的文件夹里。直接下载的版本会在启动时到 GitHub 检查更新，每天最多一次，有新版本就在后台下载。软件不会把你的任何信息上传到任何地方。如果完全不想联网，在「一沓」（Mac）或「帮助」（Windows）菜单里取消勾选「自动更新」就可以了。完整说明见[隐私政策和技术支持](https://leofallflat.github.io/draftroom/)。
 
 问题和建议可以提在 [Issues](https://github.com/leofallflat/draftroom/issues)。
 
