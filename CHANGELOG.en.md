@@ -21,6 +21,7 @@
 - The window could go blank when something went wrong in the interface.
 - On a smaller screen than last time, part of the window could be off the screen.
 - Windows: You could see "Save failed" while sync or antivirus software was using a file.
+- Other bug fixes and usability improvements.
 
 1.0.1 and 1.0.0 can't update themselves yet, so you'll need to download and install this version yourself. Your settings carry over automatically.
 

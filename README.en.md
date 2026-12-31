@@ -78,7 +78,7 @@ And the two things writers care about most:
 
 ## What's new
 
-**1.1.0** (2026-12-31) · Draftroom now downloads new versions in the background, and you have the new one the next time you open it. The Windows version is an installer, so there's nothing to extract. Lines can have their own colors. If a project folder is moved or a file is damaged, you can still get your work back. 1.0.1 and 1.0.0 can't update themselves yet, so please download and install 1.1.0 once. See the [changelog](CHANGELOG.en.md) for details.
+**1.1.0** (2026-12-31) · Draftroom now downloads new versions in the background, and you have the new one the next time you open it. The Windows version is an installer, so there's nothing to extract. Lines can have their own colors. If a project folder is moved or a file is damaged, you can still get your work back. There are also other bug fixes and usability improvements. 1.0.1 and 1.0.0 can't update themselves yet, so please download and install 1.1.0 once. See the [changelog](CHANGELOG.en.md) for details.
 
 ## Download and install
 
